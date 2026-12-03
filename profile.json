@@ -17,11 +17,14 @@
     "wave",
     "buttons"
   ],
-  "hidden": [],
+  "hidden": [
+    "streak",
+    "stats"
+  ],
   "hero": {
     "greeting": "Hi, I'm",
     "name": "x",
-    "subtitle": "eveloper",
+    "subtitle": "Developer",
     "typing": true,
     "avatarShape": "pill",
     "chips": [
