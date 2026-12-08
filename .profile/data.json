@@ -1,7 +1,7 @@
 {
- "key": "df284d51",
+ "key": "b7080be6",
  "stars": 0,
- "contributions": 449,
+ "contributions": 451,
  "repos": 1,
  "followers": 0,
  "languages": [],
@@ -89,9 +89,13 @@
    {
     "c": 2,
     "day": 7,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 8,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -99,7 +103,7 @@
   ]
  ],
  "streak": {
-  "current": 6,
+  "current": 7,
   "longest": 11
  },
  "pins": [],
